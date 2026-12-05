@@ -36,7 +36,7 @@ function App() {
 
   async function handleLogout() {
     try { await logoutUser(); }
-    catch { /* UI state is cleared even if the API is unavailable */ }
+    catch { /* Состояние очищается, даже если api недоступен */ }
     setCurrentUser(null); setSelectedValera(null);
   }
 
